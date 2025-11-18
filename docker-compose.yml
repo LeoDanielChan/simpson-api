@@ -1,0 +1,10 @@
+services:
+  simpson_api:
+    build: .
+    container_name: Simpson-API
+    volumes:
+      - .:/app
+      - /app/node_modules
+    ports:
+      - 3000:3000
+    command: npm run dev
